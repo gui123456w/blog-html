@@ -1,0 +1,24 @@
+
+.principal{
+    background-color: #fff1e6;
+    width: 50%;
+   margin: auto ;
+}
+
+h1{
+    font-size: url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&display=swap');
+    color: rgb(0, 0, 0);  
+}
+
+.data{
+    color: rgb(6, 193, 250);
+    font-size: url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');;
+}
+.titulo{
+    color: black;
+    font-size: 30px;
+}
+.posta{
+    font-size: url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');;
+    color: #27292b;
+}
